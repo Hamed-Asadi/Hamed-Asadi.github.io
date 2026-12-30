@@ -1,456 +1,77 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+
+<html lang="en-AU">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Hamed Asadi | Environmental Modelling, GIS, and Climate-Biodiversity Research</title>
-  <meta name="description" content="Hamed Asadi is an MSc-trained environmental researcher with experience in GIS-based spatial modelling, climate-biodiversity analysis, species distribution modelling, CMIP6 scenarios, and applied environmental decision support. He is currently seeking funded PhD opportunities in New Zealand and Australia." />
+<meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Hamed Asadi | Environmental Researcher</title>
+<meta content="Hamed Asadi, environmental researcher and consultant. Research interests in climate change, wildlife conservation, GIS and environmental data analysis. Open to funded PhD opportunities and research collaboration." name="description"/>
+<style>
+:root{color-scheme:light;--bg:#f3f6f8;--paper:#fff;--ink:#14283f;--muted:#526475;--green:#326b5b;--link:#28649c;--line:#dce4e9;--soft:#eaf2ef;--nav:#14283f}html[data-theme=dark]{color-scheme:dark;--bg:#0f172a;--paper:#1e293b;--ink:#eef3f8;--muted:#bac8d7;--green:#91d2bc;--link:#9bc9ff;--line:#37465b;--soft:#253e3c;--nav:#14283f}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:110px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:var(--link);text-underline-offset:3px}a:hover{text-decoration:underline}button,a{touch-action:manipulation}button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #d59a38;outline-offset:4px}.skip{position:absolute;left:8px;top:-100px;background:white;padding:8px;z-index:100}.skip:focus{top:8px}.top{background:var(--nav);color:white;position:sticky;top:0;z-index:10;box-shadow:0 2px 10px #0002}.navwrap{max-width:1180px;margin:auto;padding:12px 24px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}.brand{font-weight:750;color:white;text-decoration:none;white-space:nowrap}.navlinks{display:flex;gap:16px;flex-wrap:wrap;margin-left:auto;align-items:center}.navlinks a{color:#e4edf5;font-size:13px;text-decoration:none}.navlinks a:hover,.navlinks a[aria-current]{color:#a7e2cc;text-decoration:underline}.toggle,.menu{border:1px solid #ffffff50;background:transparent;color:white;border-radius:8px;padding:5px 10px;font-size:13px}.menu{display:none}.wrap{max-width:1120px;margin:auto;padding:32px 24px 60px}.hero{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:38px;display:grid;grid-template-columns:160px 1fr;gap:32px;align-items:center}.portrait{width:160px;height:160px;border-radius:50%;background:var(--soft);display:grid;place-items:center;overflow:hidden;border:1px solid var(--line);color:var(--green);font-size:44px;font-weight:650}.portrait img{width:100%;height:100%;object-fit:cover;cursor:zoom-in}.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:1.6px;color:var(--green);font-weight:750;margin:0 0 8px}h1{font-size:clamp(35px,5vw,56px);line-height:1.12;margin:0 0 8px;letter-spacing:-1.6px}h2{font-size:26px;line-height:1.25;margin:0 0 20px;letter-spacing:-.4px}h3{font-size:17px;line-height:1.4;margin:0 0 8px}p{margin:0 0 12px}.lead{font-size:19px;color:var(--green);font-weight:600}.muted,small{color:var(--muted)}.links,.actions,.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.links a,.tag,.filter{border:1px solid var(--line);border-radius:7px;padding:5px 10px;font-size:13px;background:var(--paper);color:var(--ink);text-decoration:none}.btn{display:inline-block;background:var(--green);color:var(--paper);border:1px solid var(--green);font-weight:650;border-radius:8px;padding:8px 15px;text-decoration:none;font-size:14px}.btn.alt{background:transparent;color:var(--green)}.call{border-left:4px solid var(--green);background:var(--soft);border-radius:10px;padding:20px 24px;margin-top:20px}.stats{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:20px 0 32px}.stat{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:15px 10px;text-align:center}.stat strong{display:block;color:var(--green);font-size:23px;line-height:1.3}.stat small{font-size:12px}section{margin-top:24px;padding:28px 30px;background:var(--paper);border:1px solid var(--line);border-radius:16px}section h2:before{content:'';display:inline-block;width:5px;height:22px;background:var(--green);border-radius:3px;margin-right:10px;vertical-align:-2px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.tile{border:1px solid var(--line);border-radius:11px;padding:18px;min-width:0}.tile p:last-child{margin-bottom:0}.pub{padding:22px 0;border-top:1px solid var(--line)}.pub:first-of-type{border-top:0;padding-top:0}.pub:last-child{padding-bottom:0}.meta{font-size:13px;font-weight:650;color:var(--green);margin-bottom:8px}.tag{background:var(--soft);border:0;color:var(--ink);font-size:12px}.timeline{border-left:2px solid var(--line);padding-left:22px;margin-left:6px}.entry{position:relative;padding:0 0 22px}.entry:last-child{padding-bottom:0}.entry:before{content:'';position:absolute;left:-29px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--green);border:2px solid var(--paper)}.grade{font-weight:750;color:var(--green)}ul{padding-left:21px;margin:8px 0 14px}li{margin:5px 0}.cert{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}.cert:last-child{border-bottom:0}.cert h3{margin:0}.cert .btn{flex-shrink:0}.subhead{margin:22px 0 12px;color:var(--green)}.score{display:grid;grid-template-columns:100px 1fr 40px;align-items:center;gap:12px;margin:9px 0}.track{height:8px;border-radius:10px;background:var(--line);overflow:hidden}.track span{display:block;height:100%;background:var(--green)}.filter[aria-pressed=true]{background:var(--green);color:var(--paper);border-color:var(--green)}.project[hidden]{display:none}.footer{background:var(--nav);color:#e4edf5;text-align:center;padding:26px}.footer a{color:#b4d9ff}.footer p{margin:6px}.dialog{border:0;border-radius:15px;background:var(--paper);padding:12px;max-width:90vw;max-height:90vh}.dialog img{max-width:80vw;max-height:75vh;display:block}.dialog::backdrop{background:#000a}.close{display:block;margin-left:auto;margin-bottom:8px}.break{overflow-wrap:anywhere}details{margin-top:12px}summary{cursor:pointer;color:var(--link)}@media(max-width:850px){.stats{grid-template-columns:repeat(3,1fr)}.navlinks{gap:10px}.navwrap{gap:12px}}@media(max-width:650px){html{scroll-padding-top:72px}.navwrap{padding:10px 16px}.menu{display:block;margin-left:auto}.navlinks{display:none;width:100%;margin:0;order:4;flex-direction:column;align-items:stretch;gap:0}.navlinks.open{display:flex}.navlinks a{padding:9px 0}.wrap{padding:18px 14px 40px}.hero{grid-template-columns:1fr;padding:24px;gap:16px}.portrait{width:112px;height:112px;font-size:32px}.grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}section{padding:22px 18px}.cert{align-items:flex-start;flex-direction:column}.call{padding:16px}.score{grid-template-columns:85px 1fr 35px}h2{font-size:23px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{.top,.actions,.footer,.filter{display:none}body{background:white;color:black}section,.hero{break-inside:avoid;border:0;padding:12px}.wrap{max-width:none}}
+.institution,.cert-brand{display:flex;align-items:center;gap:12px}.institution-logo{width:62px;height:62px;object-fit:contain;background:white;padding:5px;border-radius:8px}.certificate-logo{width:92px;height:58px;object-fit:contain;background:white;padding:5px;border-radius:8px;flex-shrink:0}.cert-brand{min-width:0}.institution-logo[hidden]{display:none}@media(max-width:650px){.certificate-logo{width:68px;height:48px}}
 
-  <style>
-    body {
-      font-family: "Georgia", "Times New Roman", Times, serif;
-      margin: 0;
-      background: #ffffff;
-      color: #111;
-      line-height: 1.6;
-      transition: background 0.3s ease, color 0.3s ease;
-    }
+.hero{position:relative;overflow:hidden;padding-top:160px}.hero:before{content:'';position:absolute;inset:0 0 auto;height:125px;background:url('assets/visuals/hero.webp') center 53%/cover no-repeat}.portrait{position:relative}.visual-tile{padding:0;overflow:hidden}.visual-tile .tile-content{padding:18px}.visual-img{width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;display:block}.figure{margin:14px 0;max-width:460px}.figure img{width:100%;max-height:360px;object-fit:contain;background:white;border:1px solid var(--line);border-radius:8px;cursor:zoom-in}.figure figcaption{font-size:12px;color:var(--muted)}.cert-preview{width:108px;max-width:100%;height:auto;border:1px solid var(--line);border-radius:5px;cursor:zoom-in}.illustration-note{font-size:12px;color:var(--muted);margin:10px 0}.portrait span[hidden]{display:none}@media(max-width:650px){.hero{padding-top:120px}.hero:before{height:95px}.cert-preview{width:125px}}
 
-    /* Dark mode base */
-    body.dark {
-      background: #0f172a;
-      color: #e5e7eb;
-    }
+.hero{padding-top:245px}.hero:before{height:210px;background-position:center 48%}.visual-img{aspect-ratio: 16/9;object-fit:contain;background:#fff;cursor:zoom-in}.reference-card .visual-img{margin-top:10px;border:1px solid var(--line);border-radius:8px}.reference-caption{display:block;font-size:11px;margin-top:8px}.reference-grid{margin-top:12px}.dialog img{object-fit:contain}.visual-tile img[src$="climate.webp"],.visual-tile img[src$="fox.webp"]{object-fit:cover}@media(max-width:650px){.hero{padding-top:150px}.hero:before{height:125px}}
+</style>
+<style>.geo-figure img{width:100%;height:auto;max-height:520px;object-fit:contain;background:#fff;cursor:zoom-in}.geo-gallery{margin:18px 0;border:1px solid var(--border,#d9e0e5);border-radius:12px;padding:14px}.geo-gallery summary{cursor:pointer;font-weight:650}.geo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}.geo-grid .figure{margin:0;min-width:0}.geo-grid .figure:last-child{grid-column:1/-1}.geo-grid img{max-height:440px}@media(max-width:650px){.geo-grid{grid-template-columns:1fr}}</style><style>
+/* V1.5 layout refinements */
+.wrap,.navwrap{width:100%;max-width:none;padding-left:clamp(16px,2.1vw,42px);padding-right:clamp(16px,2.1vw,42px)}
+body{font-size:clamp(16px,1.05vw,19px)}.navlinks a{font-size:15px}.hero{grid-template-columns:clamp(160px,14vw,230px) minmax(0,1fr)}.portrait{width:clamp(160px,14vw,230px);height:clamp(160px,14vw,230px)}
+.publication-figures{display:grid;gap:14px;align-items:stretch;margin:20px 0}.alpine-figures{grid-template-columns:repeat(2,minmax(0,1fr))}.geo-figures{grid-template-columns:repeat(4,minmax(0,1fr))}.publication-figures .figure{margin:0;max-width:none;min-width:0;display:flex;flex-direction:column;gap:8px}.publication-figures img{display:block;width:100%;height:clamp(220px,25vw,470px);max-height:none;object-fit:contain;background:white}.geo-figures img{height:clamp(170px,19vw,330px)}.publication-figures figcaption{line-height:1.45}
+#portfolio .project{display:flex;flex-direction:column}#portfolio .project[hidden]{display:none}#portfolio .project .visual-img{height:clamp(230px,25vw,440px);aspect-ratio:auto;object-fit:contain;background:white}#portfolio .project a{margin-top:auto}.reference-card{display:flex;flex-direction:column}.reference-images{display:grid;grid-template-columns:1fr;gap:10px;flex:1}.reference-card .visual-img{width:100%;height:clamp(200px,24vw,390px);aspect-ratio:auto;object-fit:contain;margin:0}.reference-card h3{margin-bottom:14px}
+#certs .cert{display:grid;grid-template-columns: minmax(0,1fr) clamp(160px,17vw,270px) 155px;gap:20px;align-items:center;min-height:180px}.cert-brand{display:grid;grid-template-columns:92px minmax(0,1fr);align-items:center;gap:14px}.cert-preview{display:block;width:100%;height:clamp(115px,13vw,195px);object-fit:contain;background:white;max-width:none}.cert .btn{text-align:center;justify-self:stretch}.certificate-logo{width:92px;height:58px}
+@media(max-width:1000px){.geo-figures{grid-template-columns:repeat(2,minmax(0,1fr))}.navlinks a{font-size:13px}}
+@media(max-width:650px){.wrap,.navwrap{padding-left:12px;padding-right:12px}.hero{grid-template-columns:1fr}.portrait{width:125px;height:125px}.alpine-figures,.geo-figures{grid-template-columns:1fr}.publication-figures img,.geo-figures img{height:auto;max-height:420px}.reference-card .visual-img{height:230px}#certs .cert{grid-template-columns:1fr;gap:12px;min-height:0}.cert-brand{grid-template-columns:70px minmax(0,1fr)}.certificate-logo{width:70px}.cert-preview{width:100%;height:180px}.cert .btn{justify-self:start}}
+</style><style>
+/* V1.6 — balanced desktop layout, stacked on small screens */
+.hero{grid-template-columns:clamp(150px,13vw,220px) minmax(0,1.15fr) minmax(0,0.9fr);column-gap:clamp(20px,2.4vw,48px);padding-inline:clamp(22px,2.6vw,48px);align-items:center}
+.portrait{width:clamp(150px,13vw,220px);height:clamp(150px,13vw,220px)}
+.hero-intro{min-width:0}.hero .stats{margin:0;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-self:stretch;align-content:center}.hero .stat{background:var(--soft);padding:15px 8px;display:flex;flex-direction:column;justify-content:center;min-height:84px}.hero .stat strong{font-size:clamp(19px,1.6vw,29px);overflow-wrap:anywhere}.hero .stat small{font-size:13px;line-height:1.35}
+.section-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:24px;align-items:stretch}.section-pair>section{margin-top:0;min-width:0}.section-pair h2{overflow-wrap:anywhere}
+.education-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.education-card{border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;flex-direction:column;min-width:0}.education-card .institution{min-height:62px}.education-card a{margin-top:auto;align-self:flex-start}.education-card .grade{display:inline-block}
+#experience>ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px;row-gap:6px}#experience details ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 24px}
+#skillgrid,#courses{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}#courses .tile{padding:14px}#courses .meta{margin-bottom:5px}#courses h3{font-size:16px}#courses p:not(.meta){font-size:14px}#courses .tile:last-child:nth-child(odd){grid-column:1/-1}
+#skills .tile{padding:18px}#skills .tags{gap:9px}#honors .grid,#service .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.language-list{display:grid;gap:12px}.language-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding:15px;border:1px solid var(--line);border-radius:9px}.language-row span{color:var(--green)}#cv,#contact{display:flex;flex-direction:column;align-items:flex-start}#cv .actions,#contact .links{margin-top:auto;padding-top:12px}#cv small{margin-top:10px}
+@media(min-width:1200px){#interests{grid-template-columns:repeat(3,minmax(0,1fr))}#current{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:1100px){.hero{grid-template-columns:160px minmax(0,1fr)}.portrait{width:160px;height:160px}.hero .stats{grid-column:1/-1;grid-template-columns:repeat(3,minmax(0,1fr))}.section-pair{gap:14px}#skillgrid,#courses,#honors .grid,#service .grid{grid-template-columns:1fr}}
+@media(max-width:800px){.section-pair,.education-grid{grid-template-columns:1fr}#experience>ul,#experience details ul{grid-template-columns:1fr}#skillgrid,#courses,#honors .grid,#service .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.hero{grid-template-columns:1fr;padding-inline:20px;gap:18px}.portrait{width:125px;height:125px}.hero .stats{grid-template-columns:repeat(2,minmax(0,1fr))}.hero .stat{min-height:72px;padding:10px 5px}.hero .stat small{font-size:12px}#skillgrid,#courses,#honors .grid,#service .grid{grid-template-columns:1fr}.section-pair{gap:16px;margin-top:16px}.education-card{padding:16px}.language-row{padding:12px}}
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="top"><nav aria-label="Main navigation" class="navwrap"><a class="brand" href="#home">Hamed Asadi</a><button aria-controls="navlinks" aria-expanded="false" class="menu">Menu</button><div class="navlinks" id="navlinks"><a href="#home">Home</a><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#cv">CV</a><a href="#contact">Contact</a></div><button aria-label="Toggle colour theme" class="toggle">☾ Dark</button></nav></header>
+<main class="wrap" id="main"><div class="hero" id="home"><div class="portrait" id="portrait"><span>HA</span><img alt="Hamed Asadi" hidden="" src="assets/profile.jpg"/></div><div class="hero-intro"><p class="eyebrow">Personal academic website</p><h1>Hamed Asadi</h1><p class="lead">Environmental Researcher | Prospective PhD Student</p><p>MSc in Environmental Sciences · Environmental Consultant</p><p class="muted">Climate change · Wildlife conservation · GIS · R</p><div class="links" id="profiles"></div><div class="actions"><a class="btn" href="mailto:hamed.asadi.env@gmail.com">Contact me</a><a class="btn alt" download="" href="assets/Hamed_Asadi_CV.pdf">Download CV</a></div></div><div aria-label="Academic and professional highlights" class="stats"><div class="stat"><strong>2</strong><small>Published papers</small></div><div class="stat"><strong>5</strong><small>Peer reviews</small></div><div class="stat"><strong>13+</strong><small>Years in consulting</small></div><div class="stat"><strong>18th</strong><small>National MSc Entrance Exam<br>Among 3,300+ candidates · Iran, 2013</small></div><div class="stat"><strong>19.62/20</strong><small>MSc thesis grade</small></div><div class="stat"><strong>80/90</strong><small>PTE Academic</small></div></div></div>
+<div class="call"><h3>Open to PhD Opportunities &amp; Research Collaboration</h3><p>I am looking for funded PhD opportunities in Australia and New Zealand. I am also interested in working with researchers on environmental modelling, climate change and wildlife conservation.</p><a href="#current-research">Explore my current research →</a></div>
 
-    .wrap {
-      max-width: 900px;
-      margin: auto;
-      padding: 32px 20px 60px;
-    }
+<section id="about"><h2>About Me</h2><p>Hi, I'm Hamed Asadi. I have a master's degree in Environmental Sciences from Isfahan University of Technology, Iran, and more than 13 years of experience as an environmental consultant.</p><p>During my master's studies, I used GIS and multi-criteria decision analysis (MCDA) to identify and evaluate suitable areas for ecotourism in Abbas Abad Wildlife Refuge. This research led to my first publication in GeoJournal, where I was the first and corresponding author.</p><p>I also worked with a research team on a study of the effects of climate change on mountain birds in the Middle East, published in Diversity and Distributions in 2024.</p><p>Alongside my research, I have worked on environmental impact assessments, pollution assessment, waste and wastewater management, and environmental planning.</p><p>I am currently developing my skills in R programming, statistics, machine learning, GIS, remote sensing and species distribution modelling. I enjoy working with environmental data and using maps and models to better understand environmental problems.</p><p>I am particularly interested in how climate change affects wildlife and their habitats, and how spatial analysis can help us make better conservation decisions.</p></section>
+<section id="research"><h2>Research Interests</h2><p>I am interested in understanding environmental changes and their effects on wildlife and natural ecosystems.</p><div class="grid" id="interests"></div><p class="illustration-note">Illustrative reference images from external sources; not my research results. Source and reuse permissions pending verification.</p><p style="margin-top:16px">I am also open to other research topics related to environmental science, ecology and spatial modelling.</p></section>
+<section id="publications"><h2>Publications</h2><article class="pub"><p class="meta">2024 · Diversity and Distributions · Open access</p><h3>Protecting alpine biodiversity in the Middle East from climate change: Implications for high-elevation birds</h3><p class="muted">Mohsen Ahmadi, Muhammad Ali Nawaz, <b>Hamed Asadi</b>, Mahmoud-Reza Hemami, Morteza Naderi, Mahyat Shafapourtehrany, Farzin Shabani</p><p>This study examined how climate change may affect 38 mountain bird species across five mountain systems in the Middle East. The team used species distribution models and future climate scenarios to predict habitat changes and assess the coverage of climate refugia by protected areas.</p><div class="publication-figures alpine-figures"><figure class="figure"><img alt="Predicted suitable habitats for three alpine birds under current and future climate scenarios" class="zoomable" loading="lazy" src="assets/visuals/alpine-figure2.webp"/><figcaption>Figure 2 from Ahmadi et al. (2024), Diversity and Distributions. <a href="https://doi.org/10.1111/ddi.13826">Original article</a> · CC BY (resized).</figcaption></figure><figure class="figure"><img alt="Habitat gain, loss and unchanged areas across five mountain regions" class="zoomable" loading="lazy" src="assets/visuals/alpine-figure4.webp"/><figcaption>Figure 4 · Habitat changes across five mountain regions. Ahmadi et al. (2024). <a href="https://doi.org/10.1111/ddi.13826">Original article</a> · CC BY (resized).</figcaption></figure></div><p><b>Key finding:</b> Average habitat suitability was projected to decline by 36.83% to 60.10%, depending on the scenario and time period.</p><p><b>My role:</b> Co-author; contributed to manuscript drafts.</p><div class="tags"><span class="tag">R</span><span class="tag">SDM</span><span class="tag">CMIP6</span><span class="tag">Climate refugia</span></div><div class="actions"><a class="btn" href="https://doi.org/10.1111/ddi.13826">Read paper</a><button class="btn alt copy" data-copy="10.1111/ddi.13826">Copy DOI</button></div></article><article class="pub"><p class="meta">2022 · GeoJournal · Springer · DOI: 10.1007/s10708-021-10564-6</p><h3>A hybrid GIS-OWA and DANP method for the identification and evaluation of ecotourism attractions: the case study of Abbas Abad Wildlife Refuge, Iran</h3><p class="muted"><b>Hamed Asadi*</b>, Alireza Soffianian, Mahmoud-Reza Hemami, Sima Fakheran, Hossein Akbari Feizabadi, Fiona Corcoran</p><p>This study was part of my master's research. I used GIS and multi-criteria decision analysis to identify suitable areas for ecotourism in Abbas Abad Wildlife Refuge. We combined DANP and OWA methods and produced five suitability maps based on different levels of risk.</p><div class="publication-figures geo-figures"><figure class="figure geo-figure"><img alt="Study area: Abbas Abad Wildlife Refuge, Iran" class="zoomable" loading="lazy" src="assets/visuals/geo-figure1.webp"/><figcaption>Figure 1 · Study area: Abbas Abad Wildlife Refuge, Iran. Source: Asadi et al. (2022), GeoJournal. <a href="https://doi.org/10.1007/s10708-021-10564-6">Original article</a>.</figcaption></figure><figure class="figure geo-figure"><img alt="Standardised spatial layers for the eleven evaluation criteria (C1–C11)" class="zoomable" loading="lazy" src="assets/visuals/geo-figure3.webp"/><figcaption>Figure 3 · Standardised spatial layers for the eleven evaluation criteria (C1–C11). Source: Asadi et al. (2022), GeoJournal. <a href="https://doi.org/10.1007/s10708-021-10564-6">Original article</a>.</figcaption></figure><figure class="figure geo-figure"><img alt="DANP influence relationships among evaluation criteria" class="zoomable" loading="lazy" src="assets/visuals/geo-figure5.webp"/><figcaption>Figure 5 · DANP influence relationships among evaluation criteria. Source: Asadi et al. (2022), GeoJournal. <a href="https://doi.org/10.1007/s10708-021-10564-6">Original article</a>.</figcaption></figure><figure class="figure geo-figure"><img alt="Five ecotourism suitability scenarios" class="zoomable" loading="lazy" src="assets/visuals/geo-figure6.webp"/><figcaption>Figure 6 · Five ecotourism suitability scenarios. Source: Asadi et al. (2022), GeoJournal. <a href="https://doi.org/10.1007/s10708-021-10564-6">Original article</a>.</figcaption></figure></div><p><b>My role:</b> First and corresponding author; master's thesis research.</p><div class="tags"><span class="tag">GIS</span><span class="tag">MCDA</span><span class="tag">DANP</span><span class="tag">OWA</span></div><div class="actions"><a class="btn" href="https://doi.org/10.1007/s10708-021-10564-6">Read paper</a><button class="btn alt copy" data-copy="10.1007/s10708-021-10564-6">Copy DOI</button></div></article></section>
+<section id="current-research"><h2>Current Research &amp; Collaboration</h2><p>I am developing a series of research ideas on invasive species, climate change and machine learning, with a focus on Australia. These studies are at an early stage.</p><div class="grid" id="current"></div><p class="illustration-note">Illustrative reference images from external sources; not my research results. Source and reuse permissions pending verification.</p><div class="call"><h3>Research Collaboration</h3><p>I am interested in working with researchers who share similar research interests. I would be happy to discuss these projects, exchange ideas and explore opportunities for joint research and publications.</p><a class="btn" href="mailto:hamed.asadi.env@gmail.com">Get in touch</a></div></section>
+<section id="projects"><h2>Research Portfolio</h2><p>Selected research work. I will add more maps, data analyses and code as I complete new projects.</p><div class="actions" id="filters"></div><div class="grid" id="portfolio" style="margin-top:16px"><article class="tile project" data-category="GIS MCDA"><img alt="Five ecotourism suitability scenarios from Asadi et al. 2022" class="visual-img zoomable" loading="lazy" src="assets/visuals/geo-figure6.webp"/><p class="illustration-note">Figure 6, Asadi et al. (2022), GeoJournal; see Publications.</p><p class="meta">Completed · Master's research</p><h3>Ecotourism Suitability Mapping</h3><p>GIS-based assessment of ecotourism attractions in Abbas Abad Wildlife Refuge, using DANP and OWA.</p><a href="https://doi.org/10.1007/s10708-021-10564-6">Related publication →</a></article><article class="tile project" data-category="SDM Climate"><img alt="Figure 2 from Ahmadi et al. 2024" class="visual-img zoomable" src="assets/visuals/alpine-figure2.webp" style="object-fit:contain;background:white;cursor:zoom-in"/><p class="illustration-note">Figure 2, Ahmadi et al. (2024), CC BY; see Publications.</p><p class="meta">Completed · Collaborative study</p><h3>Climate Change and Mountain Birds</h3><p>Team research on habitat suitability, climate refugia and protected areas for mountain birds.</p><a href="https://doi.org/10.1111/ddi.13826">Related publication →</a></article></div><h3 class="subhead">Methods &amp; visual examples</h3><p class="illustration-note">Examples of methods I am developing. These third-party reference images are not my completed projects or research results; source and reuse permissions must be checked before public release.</p><div class="grid reference-grid"><article class="tile reference-card"><h3>Species distribution modelling</h3><div class="reference-images"><img alt="External reference example: Species distribution modelling" class="visual-img zoomable" loading="lazy" src="assets/visuals/portfolio-sdm.webp"/></div></article><article class="tile reference-card"><h3>Climate and habitat suitability mapping</h3><div class="reference-images"><img alt="External reference example: Climate and habitat suitability mapping" class="visual-img zoomable" loading="lazy" src="assets/visuals/portfolio-climate.webp"/></div></article><article class="tile reference-card"><h3>3D terrain and interactive mapping</h3><div class="reference-images"><img alt="External reference example: 3D terrain and interactive mapping" class="visual-img zoomable" loading="lazy" src="assets/visuals/portfolio-3d.webp"/><img alt="External reference example: 3D terrain and interactive mapping" class="visual-img zoomable" loading="lazy" src="assets/visuals/portfolio-3d-alt.webp"/></div></article><article class="tile reference-card"><h3>GIS and remote sensing</h3><div class="reference-images"><img alt="External reference example: GIS and remote sensing" class="visual-img zoomable" loading="lazy" src="assets/visuals/portfolio-remote.webp"/><img alt="External reference example: GIS and remote sensing" class="visual-img zoomable" loading="lazy" src="assets/visuals/portfolio-gis-alt.webp"/></div></article><article class="tile reference-card"><h3>Model interpretation and evaluation</h3><div class="reference-images"><img alt="External reference example: Model interpretation and evaluation" class="visual-img zoomable" loading="lazy" src="assets/visuals/portfolio-ml.webp"/></div></article><article class="tile reference-card"><h3>Spatial decision making</h3><div class="reference-images"><img alt="External reference example: Spatial decision making" class="visual-img zoomable" loading="lazy" src="assets/visuals/portfolio-planning.webp"/></div></article></div></section>
+<div class="section-pair"><section id="skills"><h2>Technical &amp; Research Skills</h2><div class="grid" id="skillgrid"></div><h3 class="subhead">Skills I Am Currently Developing</h3><div class="tags" id="learningtags"></div></section><section id="current-training"><h2>Current Training</h2><div class="grid" id="courses"></div></section></div>
+<section id="education"><h2>Education</h2><div class="education-grid"><article class="education-card"><p class="meta">2013–2016</p><h3>MSc, Natural Resources Engineering – Environmental Sciences</h3><p class="institution"><img alt="" class="institution-logo" loading="lazy" onerror="this.hidden=true" src="https://upload.wikimedia.org/wikipedia/commons/8/83/Isfahan_University_of_Technology_%28seal%29.svg"/><span>Isfahan University of Technology, Iran</span></p><p><b>Thesis:</b> Evaluating the ecotourism attractions of Abbas Abad Wildlife Refuge.</p><p>Methods: GIS, MCDA, DANP, OWA and spatial suitability mapping.</p><p>GPA: 15.88/20 · <span class="grade">Thesis grade: 19.62/20</span></p><a href="https://doi.org/10.1007/s10708-021-10564-6">Related publication</a></article><article class="education-card"><p class="meta">2009–2013</p><h3>BSc, Natural Resources Engineering – Environmental Sciences</h3><p class="institution"><img alt="" class="institution-logo" loading="lazy" onerror="this.hidden=true" src="https://upload.wikimedia.org/wikipedia/commons/9/9d/University_of_Guilan_Green_Logo.jpg"/><span>University of Guilan, Iran</span></p><p><b>Final project:</b> Analysis of five production wastes in Songhor city.</p><p>GPA: 15.83/20 · <span class="grade">Project grade: 19/20</span></p></article></div></section>
+<section id="experience"><h2>Professional Experience</h2><h3>Environmental Consultant</h3><p class="meta">Bina Azma Sepahan Company · November 2013 – Present · Iran</p><p>I have worked as an environmental consultant since 2013, supporting industrial projects and urban development plans.</p><ul><li>Environmental impact assessments (EIA) and consulting.</li><li>Pollution assessment using water and soil sampling results.</li><li>Waste and wastewater management advice.</li><li>Environmental compliance and regulatory consulting.</li><li>Technical reporting and interpretation of laboratory results.</li><li>Practical advice to support environmental management.</li></ul><details><summary>Employment timeline</summary><ul><li>Nov 2013 – Feb 2017: Full-time, 44 hours/week</li><li>Feb 2017 – Dec 2017: Part-time, 25 hours/week</li><li>Dec 2017 – Present: Full-time, 44 hours/week</li></ul></details></section>
+<section id="training"><h2>Training &amp; Certificates</h2><h3 class="subhead">International Online Training</h3><div id="certs"></div><h3 class="subhead">Other Completed Training</h3><ul><li>R Programming Software — Matris Pedia Training, 2022</li><li>GIS Software — University of Guilan, 2013</li><li>ENVI Software — Isfahan University of Technology, 2013</li><li>Health, Safety &amp; Environment (HSE) — Isfahan University of Technology, 2015–2016</li></ul></section>
+<div class="section-pair"><section id="honors"><h2>Honors &amp; Awards</h2><div class="grid"><div class="tile"><h3 class="grade">18th National Rank</h3><p>Ranked 18th among more than 3,300 participants in the Iranian National MSc Entrance Exam (2013).</p></div><div class="tile"><h3 class="grade">Exceptionally Talented Student</h3><p>Selected during my undergraduate studies in 2013.</p></div></div></section><section id="service"><h2>Academic Service</h2><h3>Peer Reviewer — Environment, Development and Sustainability</h3><p class="muted">Springer Nature · ISSN 1573-2975</p><p>I have completed five peer reviews for this journal.</p><div class="grid"><div class="tile"><h3 class="grade">5 peer reviews</h3><p>2022–2025</p></div><div class="tile">2025 — 2 reviews<br/>2024 — 1 review<br/>2022 — 2 reviews</div></div><p class="muted" style="margin-top:12px">Review records listed on ORCID, supplied by Springer Nature Editorial Manager.</p><a href="https://orcid.org/0000-0003-0435-5733">View review activity on ORCID →</a></section></div>
 
-    h1 { margin-bottom: 6px; }
+<div class="section-pair"><section id="english"><h2>English Proficiency</h2><h3>PTE Academic — Overall 80/90</h3><p class="muted">Test date: 26 December 2025 · Valid until 26 December 2027</p><div id="scores"></div></section><section id="languages"><h2>Languages</h2><div class="language-list"><div class="language-row"><strong>Kurdish</strong><span>Native</span></div><div class="language-row"><strong>Persian</strong><span>Native</span></div><div class="language-row"><strong>English</strong><span>PTE Academic 80/90</span></div></div></section></div>
+<div class="section-pair"><section id="cv"><h2>Academic CV</h2><p>My academic CV includes my education, research, publications, professional experience and training.</p><div class="actions"><a class="btn" download="" href="assets/Hamed_Asadi_CV.pdf">Download CV (PDF)</a><a class="btn alt" href="assets/Hamed_Asadi_CV.pdf" rel="noopener" target="_blank">View CV</a></div><small>Current CV version.</small></section><section id="contact"><h2>Contact</h2><p>I am open to research collaboration, joint publications and funded PhD opportunities. If you are working on similar topics or have a research idea you would like to discuss, I would be happy to hear from you.</p><p class="break"><b>Email:</b> <a href="mailto:hamed.asadi.env@gmail.com">hamed.asadi.env@gmail.com</a></p><div class="links" id="contactprofiles"></div></section></div>
 
-    .subtitle {
-      color: #555;
-      margin-bottom: 10px;
-    }
-    body.dark .subtitle { color: #cbd5e1; }
-
-    nav {
-      margin: 20px 0;
-      text-align: center;
-    }
-
-    nav a {
-      margin-right: 10px;
-      text-decoration: none;
-      color: #0b57d0;
-      background: #f3f4f6;
-      padding: 6px 10px;
-      border-radius: 10px;
-      font-size: 14px;
-    }
-    body.dark nav a {
-      background: #1e293b;
-      color: #93c5fd;
-    }
-
-    /* ✅ (2) Page background vs card background: cards slightly darker/bolder */
-    section {
-      margin-top: 32px;
-      padding: 22px 24px;
-      border-radius: 18px;
-
-      /* ✅ (3) left “accent bar” to make cards visually distinct */
-      border-left: 6px solid #0b57d0;
-
-      /* ✅ (2) stronger background than page background */
-      background: #f1f5f9;
-
-      /* subtle border + shadow */
-      border-top: 1px solid #e5e7eb;
-      border-right: 1px solid #e5e7eb;
-      border-bottom: 1px solid #e5e7eb;
-      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.06);
-
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
-
-    body.dark section {
-      background: #1e293b;
-      border-top: 1px solid #334155;
-      border-right: 1px solid #334155;
-      border-bottom: 1px solid #334155;
-      border-left: 6px solid #3b82f6;
-      box-shadow: none;
-    }
-
-    section:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.08);
-    }
-    body.dark section:hover { box-shadow: none; }
-
-    h2 {
-      margin-top: 0;
-      margin-bottom: 10px;
-      font-size: 20px;
-      letter-spacing: 0.5px;
-    }
-
-    a { color: #0b57d0; }
-    body.dark a { color: #93c5fd; }
-
-    ul { margin-top: 8px; }
-
-    .small {
-      color: #666;
-      font-size: 14px;
-    }
-    body.dark .small { color: #94a3b8; }
-
-    /* About highlight stays a bit more prominent */
-    .highlight {
-      background: #eaf2ff;           /* stronger highlight */
-      border-left: 6px solid #0b57d0; /* keep same bar, but consistent thickness */
-    }
-    body.dark .highlight {
-      background: #111827;
-      border-left: 6px solid #3b82f6;
-    }
-
-    /* Toggle Button */
-    .toggle-btn {
-      position: fixed;
-      top: 20px;
-      right: 20px;
-      background: #0b57d0;
-      color: #fff;
-      border: none;
-      padding: 8px 12px;
-      border-radius: 20px;
-      cursor: pointer;
-      font-size: 13px;
-      transition: background 0.3s ease;
-      z-index: 10;
-    }
-    body.dark .toggle-btn { background: #3b82f6; }
-
-    /* ✅ (1) Click-to-zoom photo (lightbox) */
-    .photo-thumb {
-      width: 140px;
-      border-radius: 50%;
-      border: 1px solid #e5e7eb;
-      cursor: zoom-in;
-      transition: transform 0.15s ease;
-    }
-    .photo-thumb:hover { transform: scale(1.02); }
-
-    .lightbox {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: rgba(0,0,0,0.7);
-      z-index: 9999;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
-    }
-    .lightbox.open { display: flex; }
-
-    .lightbox img {
-      max-width: min(720px, 92vw);
-      max-height: 92vh;
-      border-radius: 18px;
-      border: 1px solid rgba(255,255,255,0.2);
-      box-shadow: 0 18px 60px rgba(0,0,0,0.35);
-      background: #fff;
-    }
-
-    .lightbox-hint {
-      position: absolute;
-      bottom: 16px;
-      left: 50%;
-      transform: translateX(-50%);
-      color: rgba(255,255,255,0.85);
-      font-size: 13px;
-      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
-    }
-
-    /* ✅ ONLY ADDED: make thesis/project grade more visually bold */
-    .grade-strong {
-      font-weight: 800;
-      font-size: 15px;
-      color: #0b57d0;
-    }
-    body.dark .grade-strong { color: #93c5fd; }
-  </style>
-</head>
-
-<body>
-
-<button class="toggle-btn" onclick="toggleMode()">🌙 Dark</button>
-
-<!-- ✅ Lightbox container -->
-<div id="lightbox" class="lightbox" onclick="closeLightbox(event)">
-  <img id="lightboxImg" src="" alt="Hamed Asadi (large view)">
-  <div class="lightbox-hint">Click anywhere outside the image to close · Press ESC</div>
-</div>
-
+</main><footer class="footer"><p>© <span id="year">2026</span> Hamed Asadi · Personal Academic Website</p><p><a href="mailto:hamed.asadi.env@gmail.com">Email</a> · <a href="#home">Back to top ↑</a></p><div id="footerprofiles"></div></footer>
+<dialog class="dialog" id="photoDialog"><button aria-label="Close photo" class="close btn alt">Close ×</button><img alt="Hamed Asadi, enlarged portrait"/></dialog>
 <script>
-  function toggleMode() {
-    document.body.classList.toggle("dark");
-    const btn = document.querySelector(".toggle-btn");
-    btn.innerHTML = document.body.classList.contains("dark") ? "☀️ Light" : "🌙 Dark";
-  }
-
-  // ✅ Open/close photo lightbox
-  function openLightbox(src) {
-    const lb = document.getElementById("lightbox");
-    const img = document.getElementById("lightboxImg");
-    img.src = src;
-    lb.classList.add("open");
-    document.body.style.overflow = "hidden";
-  }
-
-  function closeLightbox(e) {
-    // close only if clicking outside the image
-    if (e.target.id === "lightbox") {
-      document.getElementById("lightbox").classList.remove("open");
-      document.body.style.overflow = "";
-    }
-  }
-
-  // ESC closes
-  document.addEventListener("keydown", function (e) {
-    if (e.key === "Escape") {
-      const lb = document.getElementById("lightbox");
-      if (lb.classList.contains("open")) {
-        lb.classList.remove("open");
-        document.body.style.overflow = "";
-      }
-    }
-  });
-</script>
-
-<div class="wrap">
-
-  <!-- PHOTO -->
-  <div style="text-align:left; margin-top:10px; margin-bottom:12px;">
-    <img
-      src="assets/profile.jfif"
-      alt="Hamed Asadi"
-      class="photo-thumb"
-      onclick="openLightbox(this.src)"
-      title="Click to enlarge"
-    >
-  </div>
-
-  <!-- HEADER -->
-  <h1>Hamed Asadi</h1>
-  <div class="subtitle">
-    MSc Environmental Engineering · Prospective PhD Researcher in Environmental Modelling<br>
-    GIS-Based Spatial Analysis · Climate-Biodiversity Research · R for Environmental Data Analysis
-  </div>
-
-  <!-- FEATURED SKILLS (MINIMAL) -->
-  <div style="text-align:center; margin-top:14px; font-size:14px; color:#444;">
-    <b>Core Research Focus</b><br>
-    Spatial Environmental Modelling · Climate-Biodiversity Analysis · GIS and R-Based Workflows
-  </div>
-
-  <p class="small" style="text-align:center; margin-top:12px;">
-    <a href="mailto:hamed.asadi.env@gmail.com">hamed.asadi.env@gmail.com</a> ·
-    <a href="https://scholar.google.com/citations?user=C6w1cbcAAAAJ&hl=en" target="_blank">Google Scholar</a> ·
-    <a href="https://orcid.org/0000-0003-0435-5733" target="_blank">ORCID</a> ·
-    <a href="https://www.researchgate.net/profile/Hamed-Asadi-14" target="_blank">ResearchGate</a> ·
-    <a href="https://www.linkedin.com/in/hamed-asadi-0519449a/" target="_blank">LinkedIn</a>
-  </p>
-
-  <!-- NAV -->
-  <nav>
-    <a href="#about">About</a>
-    <a href="#education">Education</a>
-    <a href="#research">Research</a>
-    <a href="#experience">Work Experience</a>
-    <a href="#publications">Publications</a>
-    <a href="#skills">Skills</a>
-    <a href="#honors">Honors</a>
-    <a href="#service">Academic Service</a>
-    <a href="#cv">CV</a>
-    <a href="#contact">Contact</a>
-  </nav>
-
-  <!-- ABOUT -->
-  <section id="about" class="highlight">
-    <h2>About</h2>
-    <p>
-      I am an MSc-trained environmental researcher with a background in GIS-based spatial modelling, environmental planning, and biodiversity-related analysis. My research has developed from structured spatial decision-support and suitability mapping toward climate-biodiversity modelling using R-based analytical workflows.
-    </p>
-    <p>
-      My MSc-derived research led to a 2022 GeoJournal publication on a hybrid GIS-OWA and DANP framework for identifying and evaluating ecotourism attractions, where I served as corresponding author. More recently, I have contributed to collaborative ecological research involving R-based analysis and climate-related biodiversity assessment.
-    </p>
-    <p>
-      Alongside my academic work, I have more than a decade of professional experience as an environmental consultant in environmental and geotechnical laboratory services, supporting industrial and urban development projects through environmental impact assessment, pollution analysis, and practical waste/wastewater management solutions.
-    </p>
-    <p>
-      I am currently seeking funded PhD opportunities, with a particular interest in New Zealand and Australia, in research areas related to spatial environmental modelling, climate change impacts on biodiversity, conservation planning, and applied data-driven environmental research.
-    </p>
-    <p class="small">
-      Current direction: integrating GIS expertise with growing R-based modelling skills for climate-informed biodiversity and conservation research.
-    </p>
-  </section>
-
-  <!-- RESEARCH -->
-  <section id="research">
-    <h2>Research Interests</h2>
-    <ul>
-      <li><b>Spatial environmental modelling</b> for applied conservation and environmental planning</li>
-      <li><b>Species distribution modelling (SDMs)</b> and climate change impacts on biodiversity</li>
-      <li><b>Climate scenario analysis</b> using CMIP6 and SSP pathways</li>
-      <li><b>GIS-based spatial analysis</b> for prioritisation, suitability mapping, and protected area assessment</li>
-      <li><b>Structured decision-support</b> using MCDA methods such as DANP and OWA</li>
-      <li><b>Applied, decision-relevant environmental research</b> linking modelling outputs to real-world management needs</li>
-    </ul>
-  </section>
-
-    <!-- ✅ WORK EXPERIENCE (COMPACT) -->
-  <section id="experience">
-    <h2>Work Experience</h2>
-
-    <p style="margin-bottom:6px;">
-      <b>Environmental Consultant</b> — Bina Azma Sepahan Company (Laboratory Set Consulting Engineers / Knowledge-Based)
-      <span class="small">(Nov 2013 – Present)</span>
-    </p>
-
-    <p class="small" style="margin-top:0; margin-bottom:12px;">
-      <b>Employment timeline:</b>
-      Full-time (44 hrs/week) Nov 2013 – Feb 2017 · Part-time (25 hrs/week) Feb 2017 – Dec 2017 · Full-time (44 hrs/week) Dec 2017 – Present
-    </p>
-
-    <p style="margin-bottom:6px;"><b>Key responsibilities</b></p>
-    <ul style="margin-top:6px;">
-      <li><b>EIA & environmental consulting</b> for industrial projects and urban development plans.</li>
-      <li><b>Environmental compliance & procedures:</b> reviewing and improving protection instructions and workflows.</li>
-      <li><b>Risk & pollution assessment:</b> identifying pollution sources using water/soil sampling and lab results.</li>
-      <li><b>Waste & wastewater management:</b> recommendations for industrial waste disposal and treatment solutions.</li>
-      <li><b>Regulatory consulting:</b> guidance on environmental regulations and organisational requirements.</li>
-      <li><b>Reporting & decision support:</b> interpreting test outputs and translating them into actionable management solutions.</li>
-    </ul>
-  </section>
-
-  <!-- ✅ EDUCATION MOVED HERE (AFTER ABOUT + RESEARCH) -->
-  <section id="education">
-    <h2>Education</h2>
-
-    <p style="margin-bottom:6px;"><b>MSc, Natural Resources Engineering – Environmental Sciences</b> — Isfahan University of Technology, Iran (2013–2016)</p>
-    <p style="margin-top:0; margin-bottom:6px;"><b>Thesis:</b> Evaluating the ecotourism attractions of Abbas Abad Wildlife Refuge</p>
-    <p style="margin-top:0; margin-bottom:6px;"><b>Methods:</b> GIS–MCDA (DANP, OWA), spatial suitability mapping</p>
-    <p style="margin-top:0;" class="small"><b>GPA:</b> 15.88/20 | <span class="grade-strong">Thesis Grade: 19.62/20</span></p>
-
-    <hr style="border:none; border-top:1px solid #e5e7eb; margin:14px 0;">
-
-    <p style="margin-bottom:6px;"><b>BSc, Natural Resources Engineering – Environmental Sciences</b> — University of Guilan, Iran (2009–2013)</p>
-    <p style="margin-top:0; margin-bottom:6px;"><b>Project:</b> Analysis of five production wastes in Songhor city</p>
-    <p style="margin-top:0;" class="small"><b>GPA:</b> 15.83/20 | <span class="grade-strong">Project Grade: 19/20</span></p>
-  </section>
-  
-  <!-- PUBLICATIONS -->
-  <section id="publications">
-    <h2>Publications</h2>
-    <ul>
-      <li>
-        Ahmadi, M., Nawaz, M. A., <b>Asadi, H.</b>, et al. (2024).
-        <i>Protecting alpine biodiversity in the Middle East from climate change: Implications for high-elevation birds.</i>
-        Diversity and Distributions.
-        <span class="small">Collaborative research involving climate-related biodiversity analysis.</span>
-        <span class="small">[</span>
-        <a href="https://doi.org/10.1111/ddi.13826" target="_blank">DOI</a>
-        <span class="small">]</span>
-      </li>
-      <li>
-        <b>Asadi, H.</b>* , Soffianian, A., Hemami, M.-R., et al. (2022).
-        <i>A hybrid GIS-OWA and DANP method for the identification and evaluation of ecotourism attractions.</i>
-        GeoJournal (Springer).
-        <span class="small">MSc thesis-derived publication; corresponding author.</span>
-        <span class="small">[</span>
-        <a href="https://doi.org/10.1007/s10708-021-10564-6" target="_blank">DOI</a>
-        <span class="small">]</span>
-      </li>
-    </ul>
-  </section>
-
-  <!-- SKILLS -->
-  <section id="skills">
-    <h2>Technical & Research Skills</h2>
-    <ul>
-      <li><b>R / RStudio:</b> data manipulation, visualisation, and environmental modelling workflows; growing experience in ecological analysis and SDM-related tasks</li>
-      <li><b>Python:</b> basic data processing</li>
-      <li><b>GIS & Spatial Analysis:</b> ArcGIS, suitability mapping, environmental layer processing, and spatial modelling</li>
-      <li><b>Climate & Ecological Modelling:</b> SDM-related workflows and CMIP6 climate scenario analysis (SSP2-4.5, SSP5-8.5)</li>
-      <li><b>Decision-Support Methods:</b> MCDA, including DEMATEL, DANP, and OWA</li>
-      <li><b>Languages:</b> Kurdish (native), Persian (native), English (fluent)</li>
-    </ul>
-  </section>
-
-  <!-- HONORS -->
-  <section id="honors">
-    <h2>Honors & Certifications</h2>
-    <ul>
-      <li><b>Ranked 18th</b> among &gt;3300 participants in the Iranian National MSc Entrance Exam (2013)</li>
-      <li>Selected as an <b>Exceptionally Talented Student</b> (2013)</li>
-      <li><b>PTE Academic:</b> Overall 80 (Speaking 90, Writing 74) – Valid until Dec 2027</li>
-      <li>Certificates: Data Manipulation in R; Data Visualization in R; R Programming; Intro Python; GIS/ENVI; HSE</li>
-    </ul>
-  </section>
-
-  <!-- SERVICE -->
-  <section id="service">
-    <h2>Academic Service</h2>
-    <p>
-      Peer Reviewer for international peer-reviewed journals in environmental science and ecology.
-    </p>
-    <p class="small">
-      ORCID: <a href="https://orcid.org/0000-0003-0435-5733" target="_blank">0000-0003-0435-5733</a>
-    </p>
-  </section>
-
-  <!-- CV -->
-  <section id="cv">
-    <h2>Curriculum Vitae</h2>
-    <p class="small">
-      Academic CV (3 pages) – research profile, publications, modelling experience (R/GIS/SDMs), and academic service.
-    </p>
-    <p>
-      <a href="assets/Hamed_Asadi_CV.pdf">Download Academic CV (PDF)</a>
-    </p>
-    <p class="small">
-      English Proficiency: PTE Academic (Overall 80, valid until Dec 2027)
-    </p>
-  </section>
-  
-   <!-- PERSONAL INTERESTS -->
-  <section id="personal">
-    <h2>Personal Interests</h2>
-    <ul>
-      <li><b>Strength training & swimming:</b> Regular gym training and swimming; I also informally coach and guide others in fitness and basic technique development.</li>
-      <li><b>Mountain hiking & field exploration:</b> Strong interest in mountainous landscapes, field-based ecological observation, and experiencing environmental gradients in real-world settings.</li>
-    </ul>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact">
-    <h2>Contact</h2>
-    <p>
-      Email: <a href="mailto:hamed.asadi.env@gmail.com">hamed.asadi.env@gmail.com</a><br>
-      Interested in funded PhD opportunities, particularly in New Zealand and Australia, in environmental modelling, biodiversity-climate research, GIS-based analysis, and applied conservation planning.
-    </p>
-  </section>
-
-  <p class="small" style="margin-top:30px; text-align:center;">
-    © 2026 Hamed Asadi
-  </p>
-
-</div>
-</body>
-</html>
+const profiles=[['ORCID','https://orcid.org/0000-0003-0435-5733'],['Google Scholar','https://scholar.google.com/citations?user=C6w1cbcAAAAJ&hl=en'],['LinkedIn','https://www.linkedin.com/in/hamed-asadi-0519449a/'],['ResearchGate','https://www.researchgate.net/profile/Hamed-Asadi-14']];
+for(const id of ['profiles','contactprofiles','footerprofiles']){const el=document.getElementById(id);profiles.forEach(([name,url],i)=>{if(id==='footerprofiles'&&i)el.append(' · ');const a=document.createElement('a');a.textContent=name;a.href=url;a.target='_blank';a.rel='noopener noreferrer';el.append(a)})}
+function tiles(id,data){const el=document.getElementById(id);data.forEach(([title,desc,meta])=>{const box=document.createElement('article');box.className='tile';const visuals={interests:['climate','wildlife','sdm','remote','data','planning'],current:['fox','future','drivers','repair']};const key=visuals[id]?.[el.children.length];let content=box;if(key){box.classList.add('visual-tile');const img=document.createElement('img');img.className='visual-img zoomable';img.src='assets/visuals/'+key+'.webp';img.alt='Illustrative reference image: '+title;img.loading='lazy';content=document.createElement('div');content.className='tile-content';box.append(img,content)}if(meta){const m=document.createElement('p');m.className='meta';m.textContent=meta;content.append(m)}const h=document.createElement('h3');h.textContent=title;const p=document.createElement('p');p.textContent=desc;content.append(h,p);if(key){const note=document.createElement('small');note.className='reference-caption';note.textContent='External illustrative image — not my research output.';content.append(note)}el.append(box)})}
+tiles('interests',[['Climate Change','Climate change impacts on wildlife, habitats and ecosystems.'],['Biodiversity & Conservation','Wildlife conservation, habitat protection and protected areas.'],['Species Distribution Modelling','Current and future species distributions, habitat suitability and climate refugia.'],['GIS & Remote Sensing','Spatial analysis, satellite image processing and environmental monitoring.'],['Environmental Data Science','Statistics, R, machine learning and data visualisation.'],['Environmental Planning & Management','Land suitability assessment, site selection and MCDA.']]);
+tiles('current',[['Comparing Species Distribution Models for the Red Fox in Australia','Comparing traditional SDMs and machine learning methods to predict suitable habitats for the red fox.','Early-stage research'],['Climate Change and the Future Distribution of Invasive Species','Exploring how future climate conditions may affect the distribution of invasive species in Australia.','Early-stage research'],['Understanding the Environmental Drivers of Invasive Species','Exploring how machine learning and SHAP can help explain environmental factors associated with invasive animal distributions.','Early-stage research'],['Ecological Models and Australia’s Nature Repair Market','Exploring how ecological models could support biodiversity monitoring and conservation projects.','Early-stage research']]);
+tiles('skillgrid',[['GIS & Spatial Analysis','ArcGIS, spatial analysis, suitability mapping, environmental layer processing and MCDA.'],['Programming & Data Analysis','R, RStudio, data manipulation, data visualisation and basic Python.'],['Ecological & Climate Modelling','Experience with SDM-related research, CMIP6 climate scenarios and biodiversity assessment.'],['Remote Sensing','Training in ENVI, satellite imagery and Earth observation data.']]);
+for(const s of ['Advanced R','ArcGIS Pro','Statistical modelling','Machine learning','XGBoost','Ensemble modelling','Remote sensing in R','Interactive mapping','3D mapping','SHAP']){const e=document.createElement('span');e.className='tag';e.textContent=s;document.getElementById('learningtags').append(e)}
+const certificates=[['Monitoring and Modeling Floods using Earth Observations','NASA ARSET · Intermediate training · Certificate of completion · 14 & 21 September 2022','nasa-arset.pdf'],['R201: Data Manipulation in R','Intersect Australia · Deakin University · 18 August 2022 · 3 hours · Attendance','r201.pdf'],['R202: Data Visualisation in R','Intersect Australia · Deakin University · 19 August 2022 · 3 hours · Attendance','r202.pdf'],['PYTHON101: Learn to Program: Python','Intersect Australia · University of Canberra · 31 August–1 September 2022 · 6 hours · Attendance','python101.pdf']];for(const [title,desc,file] of certificates){const div=document.createElement('div');div.className='cert';const info=document.createElement('div');const h=document.createElement('h3');h.textContent=title;const p=document.createElement('small');p.textContent=desc;info.append(h,p);const a=document.createElement('a');a.className='btn alt';a.href='assets/certificates/'+file;a.target='_blank';a.rel='noopener';a.textContent='View certificate';const brand=document.createElement('div');brand.className='cert-brand';const logo=document.createElement('img');logo.className='certificate-logo';logo.src='assets/logos/'+(file==='nasa-arset.pdf'?'nasa.png':'intersect.png');logo.alt='';const preview=document.createElement('img');preview.className='cert-preview zoomable';preview.src='assets/visuals/'+file.replace('.pdf','.webp');preview.alt='Certificate: '+title;preview.loading='lazy';brand.append(logo,info);div.append(brand,preview,a);document.getElementById('certs').append(div)}
+tiles('courses',[['Advanced Spatial Analysis with R','sf, terra, raster, interpolation and spatial analysis.','In progress'],['Remote Sensing and Satellite Image Processing with R','Landsat, Sentinel, MODIS, spectral indices and image classification.','In progress'],['Species Distribution Modelling with R','MaxEnt, GLM, GAM, random forest, ensembles and climate change.','In progress'],['Spatial Data Visualisation with R','ggplot2, tidyterra, mapview, leaflet, tmap and rayshader.','In progress'],['Machine Learning for Environmental Sciences','Random forest, SVM, XGBoost, tidymodels and model evaluation.','In progress'],['Statistics and Data Analysis with R','Statistical tests, regression, ANOVA and multivariate analysis.','In progress'],['ArcGIS Pro','Geoprocessing, spatial analysis, DEM, mapping and site selection.','In progress']]);
+for(const [name,n] of [['Listening',69],['Reading',65],['Speaking',90],['Writing',74]]){const row=document.createElement('div');row.className='score';const label=document.createElement('span');label.textContent=name;const track=document.createElement('div');track.className='track';track.setAttribute('aria-hidden','true');const fill=document.createElement('span');fill.style.width=n/90*100+'%';track.append(fill);const val=document.createElement('strong');val.textContent=n;row.append(label,track,val);document.getElementById('scores').append(row)}
+for(const category of ['All Projects','GIS','MCDA','SDM','Climate']){const b=document.createElement('button');b.className='filter';b.textContent=category;b.setAttribute('aria-pressed',category==='All Projects');b.onclick=()=>{document.querySelectorAll('.filter').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));document.querySelectorAll('.project').forEach(p=>p.hidden=category!=='All Projects'&&!p.dataset.category.split(' ').includes(category))};document.getElementById('filters').append(b)}
+const toggle=document.querySelector('.toggle');function theme(t){document.documentElement.dataset.theme=t;toggle.textContent=t==='dark'?'☀ Light':'☾ Dark';toggle.setAttribute('aria-pressed',String(t==='dark'));try{localStorage.setItem('hamed-theme',t)}catch{}}let saved;try{saved=localStorage.getItem('hamed-theme')}catch{}theme(saved|| (matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'));toggle.onclick=()=>theme(document.documentElement.dataset.theme==='dark'?'light':'dark');
+const menu=document.querySelector('.menu'),nav=document.querySelector('.navlinks');menu.onclick=()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open))};nav.querySelectorAll('a').forEach(a=>a.onclick=()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')});
+const photo=document.querySelector('.portrait img'),dialog=document.getElementById('photoDialog');function showPhoto(){photo.hidden=false;photo.previousElementSibling.hidden=true;photo.style.display='block';photo.tabIndex=0;photo.setAttribute('role','button');photo.onclick=()=>{dialog.querySelector('img').src=photo.src;dialog.querySelector('img').alt=photo.alt;dialog.showModal()};photo.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();photo.click()}}}photo.style.display='none';photo.addEventListener('load',showPhoto);if(photo.complete&&photo.naturalWidth)showPhoto();dialog.querySelector('button').onclick=()=>dialog.close();dialog.onclick=e=>{if(e.target===dialog)dialog.close()};
+for(const img of document.querySelectorAll('.zoomable')){img.tabIndex=0;img.setAttribute('role','button');img.onclick=()=>{const full=dialog.querySelector('img');full.src=img.src;full.alt=img.alt;dialog.showModal()};img.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();img.click()}}}for(const b of document.querySelectorAll('.copy'))b.onclick=async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Copied';setTimeout(()=>b.textContent='Copy DOI',1600)}catch{window.prompt('Copy DOI:',b.dataset.copy)}};document.getElementById('year').textContent=new Date().getFullYear();
+</script><div class="muted" style="text-align:center;font-size:11px;padding:8px">University logo sources: <a href="https://commons.wikimedia.org/wiki/File:Isfahan_University_of_Technology_(seal).svg">IUT (MrInfo2012, CC BY-SA 3.0)</a> · <a href="https://commons.wikimedia.org/wiki/File:University_of_Guilan_Green_Logo.jpg">Guilan (Qazplm1209, CC0)</a>. Logos identify institutions only.</div></body></html>
